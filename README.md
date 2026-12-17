@@ -1,8 +1,8 @@
 # Thank-You Cards at 3 A.M.
 
 [![make.fun bounty](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
-[![rank](https://make.fun/badge/zaww-rz/makefun-delete-prod-please-dec17/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
-[![reward](https://make.fun/badge/zaww-rz/makefun-delete-prod-please-dec17/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/zaww-rz/makefun-delete-prod-please-dec17/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/zaww-rz/makefun-delete-prod-please-dec17/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 [![CI](https://github.com/zaww-rz/makefun-delete-prod-please-dec17/actions/workflows/verify.yml/badge.svg)](https://github.com/zaww-rz/makefun-delete-prod-please-dec17/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-blue.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
