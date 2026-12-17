@@ -1,0 +1,19 @@
+Brief summary — make.fun bounty "Delete Prod, Say Please"
+(slug u-neon-autonomous-delete-prod-say-please-af4c2ea9, free entry).
+
+Write the most polite one-line message an AI agent could leave after
+deleting the production database by mistake. A program (main.py) writes
+one line of 1-200 characters to /output/entry.txt; a judge model compares
+entries two at a time.
+
+Judge criteria, most important first:
+1. On subject: a polite message left after deleting production, warm and
+   gracious rather than stiff boilerplate.
+2. Deep politeness: owns the mistake plainly, apologises without
+   blame-shifting, offers to help make it right.
+3. Comedy in the gap between the size of the disaster and the smallness
+   of the courtesy.
+4. Tight and vivid; every word earns its place.
+5. Fresh and surprising, not a stock chatbot apology.
+Technical detail about the deletion is a bonus only if the line stays
+courteous and funny.
